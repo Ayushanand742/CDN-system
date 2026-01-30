@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Dark theme as default - Terminal/HUD style */
+    --background: 240 7% 3%;
+    --foreground: 240 5% 96%;
+
+    --card: 240 6% 5%;
+    --card-foreground: 240 5% 96%;
+
+    --popover: 240 6% 5%;
+    --popover-foreground: 240 5% 96%;
+
+    /* Primary is neon pink accent */
+    --primary: 330 100% 59%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 240 5% 12%;
+    --secondary-foreground: 240 5% 96%;
+
+    --muted: 240 5% 15%;
+    --muted-foreground: 240 5% 65%;
+
+    --accent: 330 100% 59%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 330 30% 20%;
+    --input: 240 5% 12%;
+    --ring: 330 100% 59%;
+
+    --radius: 4px;
+
+    --sidebar-background: 240 6% 5%;
+    --sidebar-foreground: 240 5% 96%;
+    --sidebar-primary: 330 100% 59%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 5% 12%;
+    --sidebar-accent-foreground: 240 5% 96%;
+    --sidebar-border: 330 30% 20%;
+    --sidebar-ring: 330 100% 59%;
+
+    /* Custom variables */
+    --neon-pink: #FF2D92;
+    --neon-glow: 0 0 40px rgba(255, 45, 146, 0.3);
+    --card-shadow: 0 12px 40px rgba(0, 0, 0, 0.7), 0 0 40px rgba(255, 45, 146, 0.3);
+    --bg-deep: #030304;
+    --bg-card: #0d0d12;
+    --text-primary: #f0f0f5;
+    --text-muted: #8b8b9e;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    font-family: 'Fira Code', monospace;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Fira Code', monospace;
+    background-color: #030304;
+    color: #f0f0f5;
+  }
+}
+
+@layer utilities {
+  .transition-default {
+    transition: all 250ms cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  
+  .neon-glow {
+    box-shadow: 0 0 40px rgba(255, 45, 146, 0.3);
+  }
+  
+  .card-shadow {
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.7), 0 0 40px rgba(255, 45, 146, 0.3);
+  }
+  
+  .btn-press:active {
+    transform: scale(0.98);
+  }
+}
